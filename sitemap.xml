@@ -16,6 +16,16 @@
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/seo-review/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/seo-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/seo-review/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/seo-review/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/seo-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/seo-review/"/>
   </url>
 </urlset>
