@@ -92,6 +92,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/wasl/"/>
   </url>
   <url>
+    <loc>https://ammaradelseo.github.io/ar/contact/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/contact/"/>
+  </url>
+  <url>
     <loc>https://ammaradelseo.github.io/ar/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
@@ -244,6 +251,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/wasl/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/wasl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/wasl/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/contact/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/contact/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/</loc>
