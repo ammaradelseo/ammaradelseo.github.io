@@ -1498,5 +1498,55 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"ليه موقعك مش ظاهر في جوجل\", \"description\": \"سبعة أسباب بتخلّي الصفحة مش ظاهرة في جوجل، بنفس ترتيب Search Console، ومعاها الفحص والإصلاح لكل سبب.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/\"}"
   ],
   "body": ""
+ },
+ "/blog/product-descriptions-salla/": {
+  "file": "blog/product-descriptions-salla/index.html",
+  "lang": "en",
+  "title": "Product Descriptions for a Salla Store That Sell | Ammar Adel",
+  "desc": "What a product description has to answer before it sells, the order that works, and how to write hundreds of them without sounding like a catalogue.",
+  "canonical": "https://ammaradelseo.github.io/blog/product-descriptions-salla/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/product-descriptions-salla/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/product-descriptions-salla/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"Writing product descriptions for a Salla store\", \"description\": \"What a product description has to answer before it sells, the order that works, and how to write hundreds of them without sounding like a catalogue.\", \"inLanguage\": \"en\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/blog/product-descriptions-salla/\"}, \"url\": \"https://ammaradelseo.github.io/blog/product-descriptions-salla/\"}"
+  ],
+  "body": ""
+ },
+ "/ar/blog/product-descriptions-salla/": {
+  "file": "ar/blog/product-descriptions-salla/index.html",
+  "lang": "ar",
+  "title": "كتابة وصف المنتجات لمتجر سلة بشكل يبيع | عمار عادل",
+  "desc": "الوصف لازم يجيب على إيه قبل ما يبيع، والترتيب اللي بيشتغل، وإزاي تكتب مئات الأوصاف من غير ما تبان كتالوج.",
+  "canonical": "https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/product-descriptions-salla/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/product-descriptions-salla/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"كتابة وصف المنتجات لمتجر سلة\", \"description\": \"الوصف لازم يجيب على إيه قبل ما يبيع، والترتيب اللي بيشتغل، وإزاي تكتب مئات الأوصاف من غير ما تبان كتالوج.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}"
+  ],
+  "body": ""
  }
 }

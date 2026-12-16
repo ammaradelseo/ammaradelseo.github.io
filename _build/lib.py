@@ -390,7 +390,14 @@ def sitemap(extra_lastmod=None):
         out.append('  </url>')
     out.append('</urlset>')
     (BASE/'sitemap.xml').write_text('\n'.join(out)+'\n', encoding='utf-8')
-    print('sitemap urls:', len(urls))
+    # a second, minimal copy at its own path: no hreflang alternates (they live in each page's head anyway)
+    plain = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        plain.append('  <url><loc>%s%s</loc></url>' % (SITE, u))
+    plain.append('</urlset>')
+    (BASE/'sitemap-plain.xml').write_text('\n'.join(plain)+'\n', encoding='utf-8')
+    print('sitemap urls:', len(urls), '| plain copy written')
 
 SKIP_CSS = ('.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--a);color:#fff;padding:10px 16px;'
  'border-radius:0 0 10px 0;z-index:99;font-weight:700}'

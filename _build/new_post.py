@@ -166,9 +166,10 @@ def main():
     # 5. share cards
     ogdir = SITE/'img/og'
     if not a.dry_run:
-        for lang, url, h1 in (('en', en_url, a.en_h1), ('ar', ar_url, a.ar_h1)):
+        # draw from the page <title>, the same source gen_cards.py uses, so the two cannot disagree
+        for lang, url, title in (('en', en_url, a.en_title), ('ar', ar_url, a.ar_title)):
             out = ogdir/(pagemap.og_slug(url) + '-v3.png')
-            art.png_card(a.motif, str(out), h1, lang)
+            art.png_card(a.motif, str(out), re.sub(r'\s*\|\s*(Ammar Adel|Ammar|عمار عادل|عمار)\s*$', '', title).strip(), lang)
             plan.append('og     %s' % out)
 
     print('\n'.join(plan))

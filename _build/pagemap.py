@@ -86,6 +86,9 @@ PAGES = {
  '/blog/why-site-not-showing-in-google/': ('audit',
    "Line drawing: a short checklist beside a magnifying glass and four ascending bars.", None),
  '/ar/blog/why-site-not-showing-in-google/': ('audit', None, "رسم خطي: قائمة فحص قصيرة بجانب عدسة مكبرة وأربعة أعمدة صاعدة."),
+ '/blog/product-descriptions-salla/': ('design',
+   "Line drawing: a page wireframe with content blocks beside a two-column layout.", None),
+ '/ar/blog/product-descriptions-salla/': ('design', None, "رسم خطي: هيكل صفحة ببلوكات محتوى بجانب تخطيط بعمودين."),
  '/privacy/': ('review', 'Line drawing: a checklist beside a clock face and a text panel.', 'Line drawing: a checklist beside a clock face and a text panel.'),
  '/ar/privacy/': ('review', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.'),
 
