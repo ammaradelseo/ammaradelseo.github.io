@@ -63,18 +63,23 @@ footer{text-align:center;color:var(--muted);padding:30px 0;font-size:.85rem}
 #mb,#mm{display:none}#mb{border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;border-radius:999px;width:38px;height:38px;font-size:1.1rem;flex:none;margin-inline-start:6px}@media(max-width:700px){nav b{display:block!important;font-size:1rem}nav .w>a{display:none}#mb{display:block}#th{width:38px;height:38px}nav.open #mm{display:flex;flex-direction:column;padding:8px 20px 14px;border-top:1px solid var(--line)}#mm a{display:block;padding:12px 8px;font-size:1rem;border-radius:10px}}a:focus-visible,button:focus-visible,summary:focus-visible,.card:focus-visible{outline:3px solid var(--a);outline-offset:2px}.tg a{padding:7px 11px!important}nav a{padding:7px 7px}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}.faq details{border:0;padding:10px 0;margin:0}.faq summary{cursor:pointer;font-weight:700;font-size:1.02rem}.faq details p{margin:8px 0 0;line-height:1.85;color:var(--ink)}.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pr .card h3{margin:0 0 8px;font-size:1.05rem;color:var(--a)}.pr .card p{color:var(--ink);font-size:.92rem;margin:0}.sg{margin:22px 0 10px;font-size:1.02rem}.sg:first-of-type{margin-top:8px}@media(max-width:700px){.pr{grid-template-columns:1fr 1fr;gap:10px}.pr .card{padding:14px}.pr .card h3{font-size:.95rem}.pr .card p{font-size:.84rem}}</style>
 <style>.pg{padding:56px 20px 20px}@media(max-width:700px){.pg{padding-top:34px}nav .w>a{display:none!important}nav .w>a:first-of-type{display:block!important}}.pg h1{margin:0 0 12px}.pg p,.pg li{line-height:1.85}.pg ul{padding-inline-start:22px}.pg .tl{color:var(--a);font-weight:700;font-size:1.1rem}</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-E98GHGEFS1"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-E98GHGEFS1');</script>
-<style>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/img/icon.svg"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style data-x="theme">
 :root{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 html{background:var(--bg)}
 body{transition:background-color .2s,color .2s}
 nav .w{display:flex;align-items:center;gap:12px;height:64px;overflow:visible}
 nav .mn{display:flex;align-items:center;justify-content:center;gap:2px;flex:1 1 auto;min-width:0}
-nav .ac{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+nav .ac{display:flex;align-items:center;gap:8px;flex:0 0 auto;direction:ltr}
 nav .brand{flex:0 0 auto;color:var(--ink);font-weight:800;font-size:1.04rem;letter-spacing:-.2px;text-decoration:none;padding:0;white-space:nowrap}
 nav .brand:hover{color:var(--a);background:none}
 nav a.on{background:var(--card2);color:var(--ink)}
-#th{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;border-radius:999px;width:36px;height:36px;font-size:1.02rem;line-height:1;flex:none;margin:0;padding:0}
+#th{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;border-radius:999px;width:36px;height:36px;line-height:1;flex:none;margin:0;padding:0}
+#th svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#th .ic-sun{display:none}
+:root[data-theme=dark] #th .ic-moon{display:none}
+:root[data-theme=dark] #th .ic-sun{display:block}
 #th:hover{border-color:var(--a);color:var(--a)}
 #mb{display:none;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;border-radius:999px;width:38px;height:38px;font-size:1.15rem;line-height:1;flex:none;margin:0;padding:0}
 #mb:hover{border-color:var(--a);color:var(--a)}
@@ -85,14 +90,25 @@ nav .tg a{padding:6px 10px!important}
  nav .mn{display:none}
  #mb{display:inline-flex}
  nav .w{height:58px;gap:8px}
- nav .brand{font-size:.97rem}
+ nav .brand{font-size:.97rem;display:inline-block!important}
  nav.open #mm{display:flex;flex-direction:column;gap:2px;padding:8px 20px 14px;border-top:1px solid var(--line);background:var(--card)}
  nav.open #mm a{display:block;padding:12px 10px;font-size:1rem;border-radius:10px;color:var(--ink);font-weight:600;text-decoration:none}
  nav.open #mm a:hover,nav.open #mm a.on{background:var(--card2);color:var(--a)}
 }
 @media(max-width:380px){nav .brand{font-size:.9rem}nav .tg a{padding:5px 7px!important;font-size:.78rem}}
+/* opaque sticky header so nothing shows through it, and anchor jumps clear it */
+nav{background:var(--bg);backdrop-filter:none}
+html{scroll-padding-top:74px}
+/* the breadcrumb is a <nav> landmark, so the sticky nav rule was catching it: it must scroll with the page */
+.bc{position:static;top:auto;z-index:auto;border:0;background:transparent;backdrop-filter:none;scroll-margin-top:74px}
+/* featured article on the blog index: a card, with a heading that is not a link-blue billboard */
+.featured{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.featured:hover{border-color:var(--a)}
+.featured .k{display:inline-block;background:var(--card2);color:var(--a);border-radius:999px;padding:4px 11px;font-size:.78rem;font-weight:700}
+.featured h2{font-size:1.26rem;margin:10px 0 6px;color:var(--ink);line-height:1.35}
+.featured p{color:var(--muted);font-size:.95rem;margin:0}
+figure.shot figcaption a{font-weight:700}
 </style>
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/img/icon.svg"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <style data-x="comp">.pg .kps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.pg .kps span{background:var(--card2);border-radius:10px;padding:6px 12px;font-weight:700;font-size:.9rem}.pg figure{margin:18px 0 0}.pg figure img{width:100%;border:1px solid var(--line);border-radius:12px;display:block}.pg figure.art{margin:20px 0 4px}.pg figure.art svg{width:100%;height:auto;display:block;border-radius:14px}@media(max-width:700px){.pg figure.art{margin:16px 0 2px}.pg figure.art svg{border-radius:10px}}.pg figcaption{color:var(--muted);font-size:.8rem;margin-top:6px}.cat{display:inline-block;background:var(--card2);color:var(--a);border-radius:999px;padding:4px 11px;font-size:.78rem;font-weight:700;margin-inline-end:8px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}@media(max-width:700px){.grid{grid-template-columns:1fr}}.cs-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:inherit}.cs-card:hover{border-color:var(--a)}.cs-card h2{font-size:1.12rem;margin:8px 0 4px}.cs-card p{color:var(--muted);font-size:.9rem;margin:6px 0 0}.cs-card .kps{margin-top:10px}.pg{padding:56px 20px 20px}.pg h1{margin:0 0 12px}.pg p,.pg li{line-height:1.85}.pg ul{padding-inline-start:22px}.pg .tl{color:var(--a);font-weight:700;font-size:1.1rem}@media(max-width:700px){.pg{padding-top:34px}}html[dir=rtl] .pg,html[dir=rtl] .pg p,html[dir=rtl] .pg li,html[dir=rtl] .pg h1,html[dir=rtl] .pg h2,html[dir=rtl] .pg h3{text-align:right}@media(max-width:700px){#cases .csgrid{grid-template-columns:1fr!important}}.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--a);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99;font-weight:700}.skip:focus{inset-inline-start:0}.bc{margin:0 0 10px}.bc ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;font-size:.86rem;color:var(--muted)}.bc li:not(:last-child)::after{content:"›";margin-inline-start:6px;color:var(--line)}html[dir=rtl] .bc li:not(:last-child)::after{content:"‹"}.bc li{white-space:nowrap}@media (max-width:480px){.bc li[data-short] .bf{display:none}.bc li[data-short]::after{content:attr(data-short)}}.bc a{color:var(--muted);text-decoration:none}.bc a:hover{color:var(--a);text-decoration:underline}.bc [aria-current]{color:var(--ink);font-weight:600}.ck{position:fixed;inset-inline:12px;bottom:12px;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.12);z-index:60}.ck[hidden]{display:none}.ck p{margin:0;font-size:.85rem;color:var(--muted);line-height:1.5}.ck button{flex:none;border:1px solid var(--a);background:var(--a);color:#fff;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}.lb{position:fixed;inset:0;background:rgba(10,14,22,.86);z-index:80;display:flex;align-items:center;justify-content:center;padding:16px}.lb[hidden]{display:none}.lb img{max-width:100%;max-height:92vh;width:auto;height:auto;border-radius:10px;background:#fff}.lb .lbx{position:absolute;top:12px;inset-inline-end:12px;background:#fff;color:#111;border:0;border-radius:999px;width:40px;height:40px;font-size:18px;cursor:pointer}figure.shot{margin:20px 0}figure.shot a{display:block}figure.shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#fff}figure.shot figcaption{color:var(--muted);font-size:.8rem;margin-top:8px;line-height:1.6}@media(max-width:700px){figure.shot img{border-radius:10px}.lb img{max-height:86vh}}</style>
 <meta property="og:site_name" content="Ammar Adel"><meta property="og:image" content="https://ammaradelseo.github.io/img/og/ar-seo-review.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ammaradelseo.github.io/img/og/ar-seo-review.png">
 </head><body><a class="skip" href="#main">تخطَّ إلى المحتوى</a>
