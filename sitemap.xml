@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ammaradelseo.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
@@ -27,5 +27,89 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/seo-review/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/seo-review/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/pharmacy/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/pharmacy/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/wasl/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/wasl/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/wasl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/wasl/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/wasl/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/wasl/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/wasl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/wasl/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/taj-al-arous/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/taj-al-arous/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/taj-al-arous/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/taj-al-arous/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/taj-al-arous/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/taj-al-arous/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/taj-al-arous/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/taj-al-arous/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/awlad-moawad/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/awlad-moawad/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/libra-advisor/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/libra-advisor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/libra-advisor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/libra-advisor/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/libra-advisor/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/libra-advisor/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/libra-advisor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/libra-advisor/"/>
   </url>
 </urlset>
