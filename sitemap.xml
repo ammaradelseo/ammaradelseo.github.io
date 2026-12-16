@@ -210,4 +210,46 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/salla-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/salla-seo/"/>
   </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/blog/what-is-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/what-is-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/what-is-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-seo/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/blog/what-is-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/what-is-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/what-is-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-seo/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/blog/what-is-technical-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/what-is-technical-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/blog/what-is-technical-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/what-is-technical-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
+  </url>
 </urlset>
