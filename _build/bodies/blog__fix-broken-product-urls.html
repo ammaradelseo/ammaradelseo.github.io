@@ -1,0 +1,23 @@
+<h1>Fixing broken product URLs: 404s and 301 redirects</h1>
+<p class="tl">A broken product URL is a page Google already knows and a visitor already wanted. The order I fix them in, and how to prove the fix worked.</p>
+<section><h2>What a 404 on a product page costs</h2>
+<p>A product URL that returns 404 is not a small thing. Google had the page indexed and it had earned whatever clicks it had; both now point at a dead end. The visitor lands on an error page and leaves, and the replacement product starts again from nothing. On a store with hundreds of products, one slug change can break dozens of pages in an afternoon.</p></section>
+<section><h2>Find the broken URLs before guessing</h2>
+<p>Search Console is the list. Open Indexing, then Pages, and read the "Not found (404)" row: it names the URLs Google tried and failed to reach. Compare it with the sitemap you publish, so you separate URLs that should exist from URLs that never did. A crawl of the store's internal links catches the ones Google has not tried yet, and the server log catches the old ones. Start with the 404s that still get impressions in the Performance report: those pages were earning something.</p></section>
+<section><h2>Match every URL to the closest product</h2>
+<p>Each broken URL gets one destination, and it is the closest thing that still exists: the same product under its new slug first, the same product in another size or colour second, the parent category last. Never send the whole batch to the home page. A redirect that lands the visitor somewhere unrelated is a soft 404 to Google, and it keeps the page out of the index as effectively as the error did.</p></section>
+<section><h2>Make the redirect a single 301</h2>
+<p>The redirect should be permanent and direct: one hop from the old URL to the new one, with no chain through a second redirect, because every extra hop loses a little signal and adds latency. Keep the query string and the trailing slash handled, and send the Arabic URL to the Arabic product. On Salla or WooCommerce it is a redirect table in the admin; on a custom stack, one line per URL in the server config.</p></section>
+<section><h2>When a redirect is the wrong answer</h2>
+<p>Not every 404 deserves a 301. A product gone for good, with no replacement and no category that fits, is better answered with a 410: it says the page is intentionally gone instead of pointing at something that will disappoint the visitor. A URL that never existed should be left alone, because redirecting invented URLs fills the index with junk.</p></section>
+<section><h2>Prove it worked</h2>
+<p>Three checks, a week apart. The 404 count in Page indexing should fall, and "Page with redirect" should rise by about the same amount. The destination should show as indexed and the old URL should be gone. And the Performance report should show the clicks the old URL used to get moving to the new one. If clicks fell and stayed down, the destination was wrong.</p></section>
+<section><h2>Make it a routine, not a rescue</h2>
+<p>Every product change creates new 404s, so the check belongs in the same weekly pass as the rest of the technical work: open the 404 report, match what is new, redirect it, note the date. The order of the other fixes is on the <a href="/services/technical-seo/">technical SEO page</a>, and the <a href="/cases/pharmacy/">pharmacy case study</a> shows the same work across a catalogue.</p></section>
+<section><h2>Questions clients ask</h2>
+<h3>How long does a 301 take to be picked up?</h3><p>Google recrawls a URL that was returning 404 within days, not hours.</p>
+<h3>Does a 301 pass the old page's ranking?</h3><p>It passes what the old page earned, over time, to the page you point it at. It is not instant.</p>
+<h3>Should I redirect to the category or to a product?</h3><p>To the closest product when one exists. The category is the fallback.</p>
+<h3>How many redirects is too many?</h3><p>One hop per URL. If a chain builds up, flatten it.</p></section>
+<section><h2>Work with me</h2><p><a class="btn" href="https://wa.me/201144349811" target="_blank" rel="noopener">Message me on WhatsApp</a></p></section>
+<section><h2>More articles</h2><ul><li><a href="/blog/what-is-technical-seo/">What is technical SEO?</a></li><li><a href="/blog/how-to-do-an-seo-audit/">How to run an SEO audit</a></li><li><a href="/blog/salla-store-design/">Salla store design that sells</a></li><li><a href="/blog/how-to-set-up-a-salla-store/">How to set up a Salla store</a></li></ul></section>
