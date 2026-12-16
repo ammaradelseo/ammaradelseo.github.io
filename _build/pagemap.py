@@ -83,6 +83,9 @@ PAGES = {
  '/blog/fix-broken-product-urls/': ('technical',
    "Line drawing: code brackets feeding a node that fans out to three index cards.", None),
  '/ar/blog/fix-broken-product-urls/': ('technical', None, "رسم خطي: قوسان برمجيان يغذّيان عقدة تتفرع إلى ثلاث بطاقات فهرسة."),
+ '/blog/why-site-not-showing-in-google/': ('audit',
+   "Line drawing: a short checklist beside a magnifying glass and four ascending bars.", None),
+ '/ar/blog/why-site-not-showing-in-google/': ('audit', None, "رسم خطي: قائمة فحص قصيرة بجانب عدسة مكبرة وأربعة أعمدة صاعدة."),
  '/privacy/': ('review', 'Line drawing: a checklist beside a clock face and a text panel.', 'Line drawing: a checklist beside a clock face and a text panel.'),
  '/ar/privacy/': ('review', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.'),
 

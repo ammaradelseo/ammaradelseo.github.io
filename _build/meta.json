@@ -1448,5 +1448,55 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"إصلاح روابط المنتجات المعطلة: من 404 إلى 301\", \"description\": \"إزاي أطلع الروابط المكسورة من Search Console، وأوصّل كل رابط بأقرب منتج ليه، وأحوّله بـ301 واحدة جوجل يتبعها.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/fix-broken-product-urls/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/fix-broken-product-urls/\"}"
   ],
   "body": ""
+ },
+ "/blog/why-site-not-showing-in-google/": {
+  "file": "blog/why-site-not-showing-in-google/index.html",
+  "lang": "en",
+  "title": "Why Your Site Is Not Showing in Google: 7 Checks | Ammar Adel",
+  "desc": "Seven reasons a page stays invisible in Google, in the order Search Console shows them, with the check and the fix for each one.",
+  "canonical": "https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"Why your site is not showing in Google\", \"description\": \"Seven reasons a page stays invisible in Google, in the order Search Console shows them, with the check and the fix for each one.\", \"inLanguage\": \"en\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/\"}, \"url\": \"https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/\"}"
+  ],
+  "body": ""
+ },
+ "/ar/blog/why-site-not-showing-in-google/": {
+  "file": "ar/blog/why-site-not-showing-in-google/index.html",
+  "lang": "ar",
+  "title": "ليه موقعك مش ظاهر في جوجل: ٧ أسباب تفحصها | عمار عادل",
+  "desc": "سبعة أسباب بتخلّي الصفحة مش ظاهرة في جوجل، بنفس ترتيب Search Console، ومعاها الفحص والإصلاح لكل سبب.",
+  "canonical": "https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/why-site-not-showing-in-google/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"ليه موقعك مش ظاهر في جوجل\", \"description\": \"سبعة أسباب بتخلّي الصفحة مش ظاهرة في جوجل، بنفس ترتيب Search Console، ومعاها الفحص والإصلاح لكل سبب.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/why-site-not-showing-in-google/\"}"
+  ],
+  "body": ""
  }
 }

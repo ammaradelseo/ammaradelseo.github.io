@@ -1,0 +1,27 @@
+<h1>Why your site is not showing in Google</h1>
+<p class="tl">Seven reasons a page stays invisible, in the order Search Console shows them, with the check and the fix for each one.</p>
+<section><h2>Start with one URL, not the whole site</h2>
+<p>"My site is not on Google" is almost always one page, not the whole site. Put that address into URL Inspection in Search Console: the answer tells you which reason applies before you change anything.</p></section>
+<section><h2>1. The URL is not indexed yet</h2>
+<p>Inspection says the URL is not on Google. That is not an error by itself: a new page waits for a crawl, and a site with few links waits longer. Request indexing once, then leave it. If the same message is there a week later, one of the reasons below is holding the page back.</p></section>
+<section><h2>2. A noindex tag is still on the page</h2>
+<p>A noindex in the page head, or an X-Robots-Tag in the response, keeps the page out of the index while still letting Google crawl it. It is the usual leftover from a staging copy or a theme setting. Inspection shows it as excluded by noindex. Remove it and request indexing again.</p></section>
+<section><h2>3. robots.txt blocks the crawler</h2>
+<p>The robots.txt report lists what Google was refused. A rule written for a staging folder, or a plugin that disallows the whole site, keeps pages out before they are read. Check the file at the domain root, not a copy inside a folder, then test the URL with the checker in the report.</p></section>
+<section><h2>4. The canonical names another address</h2>
+<p>A page can be indexed under an address that is not the one you shared. If the canonical tag names a different URL, or a redirect sends the old one elsewhere, Google credits that address. Open page indexing in Inspection, read which URL Google chose, then fix the tag or the redirect.</p></section>
+<section><h2>5. The sitemap is missing or wrong</h2>
+<p>A sitemap is a list, not a command. If the URL is not in it, add it. If it is in the file but the report says it could not be fetched, the file is not where the sitemap address says, or a robots rule blocks it. Keep it to pages that return 200.</p></section>
+<section><h2>6. Nothing links to the page</h2>
+<p>A page with no internal links is a page Google finds late or never. It should be reachable from the home page, a category, or an article already indexed, through a link a person would click. A link inside a script-built menu may not be followed at all.</p></section>
+<section><h2>7. The page answers nothing people search</h2>
+<p>This one never shows as an error. The page is indexed, returns 200, and has no impressions in Performance. Its words do not match what anyone types, or a stronger page already answers the question. Rewrite the title and the first lines around the phrase a buyer uses.</p></section>
+<section><h2>When all seven checks pass</h2>
+<p>Then the page is eligible, and what is left is ranking rather than indexing. Open Performance and look at the queries the page appears for. A page that appears for the right queries with no clicks has a title problem, not an indexing problem. The fix order is the same as an <a href="/blog/how-to-do-an-seo-audit/">SEO audit</a>; the technical side is on the <a href="/services/technical-seo/">technical SEO page</a>.</p></section>
+<section><h2>Questions clients ask</h2>
+<h3>How long does Google take to index a new page?</h3><p>It decides on its own schedule, and a site with few incoming links waits longer. Request indexing once and look again in a week.</p>
+<h3>I requested indexing and nothing happened</h3><p>The request only adds the URL to a queue. A noindex, a robots block or a canonical elsewhere stops it from working.</p>
+<h3>Should I resubmit the sitemap every day?</h3><p>No. Submit it once, keep it correct, and read the report when something is wrong.</p>
+<h3>Does deleting and republishing the page help?</h3><p>It makes things worse: a new URL starts from nothing. Fix the cause on the page you have.</p></section>
+<section><h2>Work with me</h2><p><a class="btn" href="https://wa.me/201144349811" target="_blank" rel="noopener">Message me on WhatsApp</a></p></section>
+<section><h2>More articles</h2><ul><li><a href="/blog/what-is-technical-seo/">What is technical SEO?</a></li><li><a href="/blog/how-to-do-an-seo-audit/">How to do an SEO audit</a></li><li><a href="/blog/fix-broken-product-urls/">Fixing broken product URLs</a></li><li><a href="/services/seo-audit/">SEO audit service</a></li></ul></section>
