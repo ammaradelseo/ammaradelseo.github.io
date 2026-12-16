@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ammaradelseo.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
+  </url>
+  <url>
     <loc>https://ammaradelseo.github.io/about/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/about/"/>
@@ -8,11 +15,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/about/"/>
   </url>
   <url>
+    <loc>https://ammaradelseo.github.io/ar/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
+  </url>
+  <url>
     <loc>https://ammaradelseo.github.io/ar/about/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/about/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/blog/how-to-do-an-seo-audit/</loc>
@@ -27,13 +48,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/how-to-set-up-a-salla-store/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/how-to-set-up-a-salla-store/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/how-to-set-up-a-salla-store/"/>
-  </url>
-  <url>
-    <loc>https://ammaradelseo.github.io/ar/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/blog/salla-store-design/</loc>
@@ -64,18 +78,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
   </url>
   <url>
-    <loc>https://ammaradelseo.github.io/ar/cases/awlad-moawad/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
-  </url>
-  <url>
     <loc>https://ammaradelseo.github.io/ar/cases/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/cases/awlad-moawad/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/cases/libra-advisor/</loc>
@@ -113,25 +127,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/contact/"/>
   </url>
   <url>
-    <loc>https://ammaradelseo.github.io/ar/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
-  </url>
-  <url>
     <loc>https://ammaradelseo.github.io/ar/seo-review/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/seo-review/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/seo-review/"/>
-  </url>
-  <url>
-    <loc>https://ammaradelseo.github.io/ar/services/ecommerce-seo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/ecommerce-seo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/services/</loc>
@@ -139,6 +139,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/ar/services/ecommerce-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/ecommerce-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/ar/services/local-seo/</loc>
@@ -176,6 +183,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/technical-seo/"/>
   </url>
   <url>
+    <loc>https://ammaradelseo.github.io/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
+  </url>
+  <url>
     <loc>https://ammaradelseo.github.io/blog/how-to-do-an-seo-audit/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/how-to-do-an-seo-audit/"/>
@@ -188,13 +202,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/how-to-set-up-a-salla-store/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/how-to-set-up-a-salla-store/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/how-to-set-up-a-salla-store/"/>
-  </url>
-  <url>
-    <loc>https://ammaradelseo.github.io/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/blog/salla-store-design/</loc>
@@ -225,18 +232,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/blog/what-is-technical-seo/"/>
   </url>
   <url>
-    <loc>https://ammaradelseo.github.io/cases/awlad-moawad/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
-  </url>
-  <url>
     <loc>https://ammaradelseo.github.io/cases/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/cases/awlad-moawad/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/cases/awlad-moawad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/cases/awlad-moawad/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/cases/libra-advisor/</loc>
@@ -274,25 +281,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/contact/"/>
   </url>
   <url>
-    <loc>https://ammaradelseo.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/"/>
-  </url>
-  <url>
     <loc>https://ammaradelseo.github.io/seo-review/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/seo-review/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/seo-review/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/seo-review/"/>
-  </url>
-  <url>
-    <loc>https://ammaradelseo.github.io/services/ecommerce-seo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/ecommerce-seo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/services/</loc>
@@ -300,6 +293,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/"/>
+  </url>
+  <url>
+    <loc>https://ammaradelseo.github.io/services/ecommerce-seo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ammaradelseo.github.io/ar/services/ecommerce-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ammaradelseo.github.io/services/ecommerce-seo/"/>
   </url>
   <url>
     <loc>https://ammaradelseo.github.io/services/local-seo/</loc>
