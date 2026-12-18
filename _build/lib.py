@@ -424,7 +424,8 @@ SKIP_CSS = ('.skip{position:absolute;inset-inline-start:-9999px;top:0;background
  '@media(max-width:700px){figure.shot img{border-radius:10px}.lb img{max-height:86vh}}'
 )
 
-PAGE_CSS = (''
+PAGE_CSS = ('a.card{display:block;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}'
+ 'a.card:hover{border-color:var(--a)}a.card:hover h3{color:var(--a)}'
  '.pg .kps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}'
  '.pg .kps span{background:var(--card2);border-radius:10px;padding:6px 12px;font-weight:700;font-size:.9rem}'
  '.pg figure{margin:18px 0 0}.pg figure img{width:100%;border:1px solid var(--line);border-radius:12px;display:block}'
