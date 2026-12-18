@@ -29,7 +29,9 @@ Written 16 December 2026 for whoever maintains the site next. Everything below w
 
 ```bash
 cd ~/build
-python3 build.py && python3 patch_legacy.py && python3 count_words.py   # must end "0 outside 650-700"
+python3 build.py && python3 lastmod.py && python3 build.py && python3 patch_legacy.py && python3 count_words.py   # must end "0 outside 650-700"
+
+`lastmod.py` gives every page whose HTML changed a `<lastmod>` of that day in `sitemap.xml` (it compares the built file with git `HEAD`; `--since <commit>` backfills from an older commit). Without it the sitemap tells Google nothing changed, which is the signal it uses to decide what to recrawl.
 
 cd ~/site
 git add -A

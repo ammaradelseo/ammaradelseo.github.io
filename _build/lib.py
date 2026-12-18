@@ -381,7 +381,7 @@ def sitemap(extra_lastmod=None):
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u in urls:
         m = META[u]
-        lm = '2026-12-06' if 'seo-review' in u else '2026-12-16'
+        lm = m.get('lastmod') or ('2026-12-06' if 'seo-review' in u else '2026-12-16')
         out.append('  <url>')
         out.append('    <loc>%s%s</loc>' % (SITE, u))
         out.append('    <lastmod>%s</lastmod>' % lm)
