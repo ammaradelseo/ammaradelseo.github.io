@@ -394,7 +394,8 @@ def sitemap(extra_lastmod=None):
     plain = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        plain.append('  <url><loc>%s%s</loc></url>' % (SITE, u))
+        lm = META[u].get('lastmod') or ('2026-12-06' if 'seo-review' in u else '2026-12-16')
+        plain.append('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, lm))
     plain.append('</urlset>')
     (BASE/'sitemap-plain.xml').write_text('\n'.join(plain)+'\n', encoding='utf-8')
     print('sitemap urls:', len(urls), '| plain copy written')
