@@ -1571,7 +1571,7 @@
   "file": "ar/blog/product-descriptions-salla/index.html",
   "lang": "ar",
   "title": "كتابة وصف المنتجات لمتجر سلة بشكل يبيع | عمار عادل",
-  "desc": "الوصف لازم يجيب على إيه قبل ما يبيع، والترتيب اللي بيشتغل، وإزاي تكتب مئات الأوصاف من غير ما تبان كتالوج.",
+  "desc": "الوصف يجيب عن أي سؤال قبل أن يبيع، والترتيب الذي ينجح، وكيف تكتب مئات الأوصاف دون أن تبدو قالبًا واحدًا.",
   "canonical": "https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/",
   "alts": [
    [
@@ -1588,7 +1588,7 @@
    ]
   ],
   "ld": [
-   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"كتابة وصف المنتجات لمتجر سلة\", \"description\": \"الوصف لازم يجيب على إيه قبل ما يبيع، والترتيب اللي بيشتغل، وإزاي تكتب مئات الأوصاف من غير ما تبان كتالوج.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}"
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"كتابة وصف المنتجات لمتجر سلة\", \"description\": \"الوصف يجيب عن أي سؤال قبل أن يبيع، والترتيب الذي ينجح، وكيف تكتب مئات الأوصاف دون أن تبدو قالبًا واحدًا.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-16\", \"dateModified\": \"2026-12-16\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/product-descriptions-salla/\"}"
   ],
   "body": "",
   "lastmod": "2026-12-18"
