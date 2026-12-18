@@ -145,7 +145,8 @@ def nav_html(lang, url, home=False):
             % (t['nav'], inner, links))
 
 def og_url(url):
-    return '%s/img/og/%s-v3.png' % (SITE, pagemap.og_slug(url))
+    v = META.get(url, {}).get('ogv', 'v3')
+    return '%s/img/og/%s-%s.png' % (SITE, pagemap.og_slug(url), v)
 
 def art_label(url):
     return pagemap.alt(url).replace('"', '&quot;')
