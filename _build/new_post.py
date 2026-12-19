@@ -50,10 +50,10 @@ def fill(lang, h1, lead, slug):
         'LEAD': 'TODO: سطر مقدمة واحد يقول لمن المقال وإيه اللي هيطلع بيه.' if ar
                 else 'TODO: one lead sentence: who this is for and what they leave with.',
         'FAQ_H2': 'أسئلة شائعة' if ar else 'Questions clients ask',
-        'WORK_H2': 'اعمل معايا' if ar else 'Work with me',
-        'WORK_CTA': 'كلمني على واتساب' if ar else 'Message me on WhatsApp',
+        'WORK_H2': 'اعمل معي' if ar else 'Work with me',
+        'WORK_CTA': 'راسلني على واتساب' if ar else 'Message me on WhatsApp',
         'WA_LINK': WA,
-        'MORE_H2': 'مقالات تانية' if ar else 'More articles',
+        'MORE_H2': 'مقالات أخرى' if ar else 'More articles',
         'INTERNAL_LINKS': links,
     }
     for i in range(1, 5):

@@ -17,3 +17,13 @@ Written by the content/publishing agent. Newest first.
 
 - Repo deploy keys: added `instinct-content-ammaradelseo-20261216` (ED25519, fingerprint `SHA256:V6JWm/sq9Zud16O6rhwATaiiPVNYqoHjFiFJLGii9cQ`, write access) alongside the existing `instinct-deploy-ammaradelseo-20261216`. Ammar added it and confirmed on 16 Dec 2026.
 - No page changed. 56 pages, sitemap 56 URLs, all inside 650–700 words.
+
+## 2026-12-19 — article: Arabic content writer, what to expect when you hire one (EN + AR)
+
+- URLs: `/blog/arabic-content-writer-hiring/` and `/ar/blog/arabic-content-writer-hiring/`. 62 pages, sitemap 62 URLs, every content page inside 650-700 words (EN 692, AR 686), both cards 1200x630 with the title only.
+- Phrase test (Google Autocomplete, no keyword tool available): `arabic content writer` returns eight suggestions (jobs, remote jobs, freelance, copy writer, content writing in arabic); `seo content writer` returns ten. Empty: `arabic seo content writer`, `hire arabic seo writer`, `arabic seo writer`. Arabic: `كاتب محتوى عربي` returns three (including `مطلوب كاتب محتوى عربي` and `... عن بعد`); `كاتب محتوى SEO عربي` and `كاتب مقالات SEO` are empty. Titles therefore lead with "Arabic Content Writer" / "كاتب محتوى عربي" and carry SEO in the description and body.
+- Internal links out: product-descriptions-salla, what-is-seo, services/seo-content-writing (both languages). Internal links in: `/blog/seo-for-small-business/` and `/ar/services/seo-content-writing/` now point at the new article.
+- Numbers: none from performance data. The only digits are structural (two opening lines, ten minutes, seven hundred words).
+- Blog indexes trimmed again (EN 658, AR 668) because the new card pushed them past 700; the prose blocks were cut so three more cards fit before the next trim.
+- Trap found: the AR furniture in `new_post.py` was still colloquial ("اعمل معايا", "مقالات تانية", "كلمني على واتساب"). Fixed the defaults to MSA for future posts, and the new AR article uses "اعمل معي", "مقالات أخرى", "راسلني على واتساب".
+- `gen_cards.py` rewrote the superseded v3 cards of the 11 retitled pages; those files were reverted so no live image changed in place.

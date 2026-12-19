@@ -134,7 +134,7 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"عمار عادل\", \"item\": \"https://ammaradelseo.github.io/ar/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"مقالات\", \"item\": \"https://ammaradelseo.github.io/ar/blog/\"}]}"
   ],
   "body": "\n<h1>مقالات</h1>\n<p class=\"tl\">إزاي البحث بيشتغل، وإيه اللي يتصلح الأول، وشكل الشغل في الواقع.</p>\n<p>ملاحظات عملية من شغل SEO على مواقع حقيقية في مصر والسعودية. بدون طرق مختصرة مش موجودة.</p>\n<a class=\"featured\" href=\"/ar/blog/what-is-seo/\"><span class=\"k\">مقال مميز</span><h2>ما هو تحسين محركات البحث (SEO)؟</h2><p>معنى تحسين محركات البحث (SEO)، وإيه اللي جوجل بتعمله بالصفحة فعلًا، وشكل الشغل في الواقع، من أخصائي SEO بيشتغل في مصر والسعودية.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a>\n<div class=\"grid\"><a class=\"cs-card\" href=\"/ar/blog/what-is-technical-seo/\"><h2>إيه هو SEO التقني؟</h2><p>شرح SEO التقني: إيه اللي بيمنع جوجل تزحف وتفهرس وتعرض الصفحة، وإزاي تلاقيه في Search Console، وبأنهي ترتيب تصلحه.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a><a class=\"cs-card\" href=\"/ar/blog/how-to-do-an-seo-audit/\"><h2>إزاي تعمل تدقيق SEO</h2><p>تدقيق SEO عملي في 5 خطوات: اقرا Search Console، وافحص كل صفحة بتستهدف إيه، ولاقي المشاكل التقنية، وقارن الظهور بالنقرات، ورتّب الإصلاحات.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a><a class=\"cs-card\" href=\"/ar/blog/seo-for-small-business/\"><h2>SEO للمشاريع الصغيرة</h2><p>إيه اللي بيفرق فعلًا في موقع صغير: صفحة لكل خدمة ومدينة، وSearch Console من أول يوم، والشغل اللي تقدر تأجله لحد ما الصفحات تبقى موجودة.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a><a class=\"cs-card\" href=\"/ar/blog/how-to-set-up-a-salla-store/\"><h2>إزاي تنشئ متجر سلة</h2><p>تجهيز متجر سلة بالترتيب الصح: المنتجات والأوصاف قبل القالب، والصفحات اللي المتجر محتاجها، وإيه اللي تفحصه قبل الإطلاق.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a><a class=\"cs-card\" href=\"/ar/blog/salla-store-design/\"><h2>تصميم متجر سلة يبيع</h2><p>قرارات التصميم اللي بتأثر على البيع والـSEO في متجر سلة: صفحة المنتج، والأقسام، وسرعة الموبايل، وصفحات الثقة، وإيه اللي تقيسه.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">اقرأ المقال ←</p></a></div>\n",
-  "lastmod": "2026-12-18"
+  "lastmod": "2026-12-19"
  },
  "/ar/blog/salla-store-design/": {
   "file": "ar/blog/salla-store-design/index.html",
@@ -648,7 +648,7 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"عمار عادل\", \"item\": \"https://ammaradelseo.github.io/ar/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"خدمات SEO\", \"item\": \"https://ammaradelseo.github.io/ar/services/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"كتابة محتوى SEO بالعربية والإنجليزية\", \"item\": \"https://ammaradelseo.github.io/ar/services/seo-content-writing/\"}]}"
   ],
   "body": "\n<p><a href=\"/ar/services/\" style=\"color:var(--a);font-weight:700\">→ كل الخدمات</a></p>\n<h1>كتابة محتوى SEO بالعربية والإنجليزية</h1>\n<p class=\"tl\">مقالات وصفحات خدمات وصفحات مدن ووصف منتجات، مكتوبة على الكلمات اللي الناس بتدور بيها فعلًا.</p>\n<p style=\"margin:16px 0 0\"><a class=\"btn\" href=\"https://wa.me/201144349811\" target=\"_blank\" rel=\"noopener\">راسلني على واتساب</a></p>\n<section><h2>إيه اللي بكتبه</h2><p>كل صفحة بتبدأ من كلمة بحث ومن نية اللي بيدور عليها، مش من عدد كلمات. بكتب:</p><ul><li>مقالات ومواضيع مدونة بالعربي أو الإنجليزي.</li><li>صفحات خدمات وصفحات مدن أو مناطق للشركات اللي بتخدم أكتر من مكان.</li><li>وصف منتجات ونصوص أقسام للمتاجر الإلكترونية.</li><li>إعادة كتابة صفحات بتظهر في جوجل بس بتاخد نقرات قليلة.</li></ul></section>\n<section><h2>إزاي بشتغل على الصفحة</h2><ol><li>بحث الكلمات المفتاحية في Search Console وAhrefs وSemrush وSE Ranking، ومراجعة اللي بيظهر بالفعل على الكلمة.</li><li>مطابقة نوع الصفحة مع النية: المقال بيجاوب على سؤال، وصفحة الخدمة بتبيع الخدمة، وصفحة المدينة بتغطي مكان واحد.</li><li>الكتابة بالعربي أو الإنجليزي بنفس أسلوب الموقع.</li><li>تحسين الصفحة: العنوان، والعناوين الفرعية، والروابط الداخلية، وأسماء الصور والنص البديل.</li><li>بعد النشر، مراجعة الكلمات اللي الصفحة بدأت تظهر بيها في Search Console وتحسينها على أساسها.</li></ol></section>\n<section><h2>الإثبات</h2><p>في موقع صيدلية إلكترونية، كان إصلاح روابط المنتجات المعطّلة وتحسين صفحات المنتجات المتراجعة (العناوين والمحتوى والصور) جزء من الشغل اللي وصل الموقع لـ156 ألف نقرة و10.2 مليون ظهور في 6 أشهر، بمتوسط ترتيب 5.6 (Google Search Console). وفي موقع خدمات نقل في الدمام كتبت المحتوى والصور والنص البديل والروابط الداخلية في Elementor؛ والظهور طلع من 13.5 ألف لـ31.7 ألف في 3 أشهر مقابل الـ3 اللي قبلها. الصور والأرقام كاملة في <a href=\"/ar/cases/\">دراسات الحالة</a>.</p></section>\n<section><h2>لو بتوظّف كاتب محتوى</h2><p>الشركات اللي بتوظّف كاتب محتوى بتاخد نفس الطريقة: بشتغل على البريف والأسلوب بتاعكم، وبحافظ على نبرة واحدة في كل الصفحات، وبقول إيه اللي اتغيّر وليه. بكتب بالعربي والإنجليزي منذ 2023.</p></section>\n<section><h2>نعمل مع بعض</h2><p>قوللي عن الموقع وإيه اللي عايزه يوصل له. بشتغل مع عملاء في مصر والسعودية والخليج، بالعربي والإنجليزي، وبيرد عليك في أقرب وقت.</p><p><a class=\"btn\" href=\"https://wa.me/201144349811\" target=\"_blank\" rel=\"noopener\">راسلني على واتساب</a> <a class=\"btn g\" href=\"mailto:adelamar052@gmail.com\">إيميل</a></p></section>\n<p><a href=\"/ar/services/\" style=\"color:var(--a);font-weight:700\">كل الخدمات</a> · <a href=\"/ar/cases/\" style=\"color:var(--a);font-weight:700\">دراسات الحالة</a>",
-  "lastmod": "2026-12-18"
+  "lastmod": "2026-12-19"
  },
  "/ar/services/technical-seo/": {
   "file": "ar/services/technical-seo/index.html",
@@ -758,7 +758,7 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Ammar Adel\", \"item\": \"https://ammaradelseo.github.io/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Articles\", \"item\": \"https://ammaradelseo.github.io/blog/\"}]}"
   ],
   "body": "\n<h1>Articles</h1>\n<p class=\"tl\">How search works, what to fix first, and what the work actually looks like.</p>\n<p>Practical notes from SEO work on real sites in Egypt and Saudi Arabia. No shortcuts that do not exist.</p>\n<a class=\"featured\" href=\"/blog/what-is-seo/\"><span class=\"k\">Featured</span><h2>What is SEO?</h2><p>What SEO means, what Google actually does with a page, and what the work looks like in practice, from an SEO specialist working in Egypt and Saudi Arabia.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a>\n<div class=\"grid\"><a class=\"cs-card\" href=\"/blog/what-is-technical-seo/\"><h2>What is technical SEO?</h2><p>Technical SEO explained: what stops Google crawling, indexing and rendering a page, how to find it in Search Console, and the order to fix it in.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a><a class=\"cs-card\" href=\"/blog/how-to-do-an-seo-audit/\"><h2>How to do an SEO audit</h2><p>A practical SEO audit in five steps: read Search Console, check what each page targets, find the technical blockers, compare impressions with clicks, and order the fixes.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a><a class=\"cs-card\" href=\"/blog/seo-for-small-business/\"><h2>SEO for a small business</h2><p>What actually moves the needle for a small site: one page per service and city, Search Console from day one, and the work you can skip until the pages exist.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a><a class=\"cs-card\" href=\"/blog/how-to-set-up-a-salla-store/\"><h2>How to set up a Salla store</h2><p>Setting up a Salla store in the right order: products and descriptions before the theme, the pages a store needs, and what to check before launch.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a><a class=\"cs-card\" href=\"/blog/salla-store-design/\"><h2>Salla store design that sells</h2><p>Design decisions that affect both conversion and SEO on a Salla store: the product page, categories, mobile speed, trust pages, and what to measure.</p><p style=\"color:var(--a);font-weight:700;margin-top:12px\">Read the article →</p></a></div>\n",
-  "lastmod": "2026-12-18"
+  "lastmod": "2026-12-19"
  },
  "/blog/salla-store-design/": {
   "file": "blog/salla-store-design/index.html",
@@ -812,7 +812,7 @@
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Ammar Adel\", \"item\": \"https://ammaradelseo.github.io/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Articles\", \"item\": \"https://ammaradelseo.github.io/blog/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"SEO for a small business\", \"item\": \"https://ammaradelseo.github.io/blog/seo-for-small-business/\"}]}"
   ],
   "body": "\n<p><a href=\"/blog/\" style=\"color:var(--a);font-weight:700\">← Articles</a></p>\n<h1>SEO for a small business</h1>\n<p class=\"meta\">Ammar Adel · 16 December 2026 · 4 min read</p>\n<div class=\"toc\"><b>In this article</b><ul><li><a href=\"#s1\">What actually moves for a small site</a></li><li><a href=\"#s2\">The first three things</a></li><li><a href=\"#s3\">What to skip for now</a></li><li><a href=\"#s4\">Time, and what not to expect</a></li><li><a href=\"#s5\">When to bring someone in</a></li></ul></div>\n<section id=\"s1\"><h2>What actually moves for a small site</h2><p>A small site does not win by publishing fifty articles. It wins by being the clearest answer for the few things it actually sells, in the places it actually serves. That means one page per service, one page per city where the service is sold, and a title that says exactly what the page is.</p></section>\n<section id=\"s2\"><h2>The first three things</h2><ol><li>Set up Search Console and keep the verification file. Without it you are guessing about every decision after this.</li><li>Give every page one clear term, and check that no two pages are chasing the same one.</li><li>Make sure the pages Google has can be reached: sitemap submitted, no 404s on old URLs, no page blocked by accident.</li></ol></section>\n<section id=\"s3\"><h2>What to skip for now</h2><p>Backlink campaigns before the pages exist, a paid tool subscription before Search Console is set up, and a blog before the service pages are right. Each of these costs money or time and none of them fixes a site that has no clear pages to rank.</p></section>\n<section id=\"s4\"><h2>Time, and what not to expect</h2><p>New pages take time to be crawled, indexed and ranked, and the amount of time is Google’s decision, not yours. What you can control is that the page is reachable, targeted, and worth clicking. I do not promise a position or a date, and I would be careful with anyone who does.</p></section>\n<section id=\"s5\"><h2>When to bring someone in</h2><p>If the site has been live for months with no impressions at all, or pages that used to bring traffic stopped, that is the point where a technical check saves more time than more content. The <a href=\"/seo-review/\">free SEO review</a> is the shortest way to find out which of the two it is.</p></section>\n<section><h2>Work with me</h2><p>If this is the kind of problem your site has, I do <a href=\"/services/\">SEO services</a> and a <a href=\"/seo-review/\">free SEO review</a>. Tell me about the site and I will reply as soon as I can.</p><p><a class=\"btn\" href=\"https://wa.me/201144349811\" target=\"_blank\" rel=\"noopener\">Message me on WhatsApp</a></p></section><section><h2>More articles</h2><ul><li><a href=\"/blog/what-is-seo/\">What is SEO?</a></li><li><a href=\"/blog/what-is-technical-seo/\">What is technical SEO?</a></li><li><a href=\"/blog/how-to-do-an-seo-audit/\">How to do an SEO audit</a></li><li><a href=\"/blog/how-to-set-up-a-salla-store/\">How to set up a Salla store</a></li><li><a href=\"/blog/salla-store-design/\">Salla store design that sells</a></li></ul></section>",
-  "lastmod": "2026-12-18"
+  "lastmod": "2026-12-19"
  },
  "/blog/what-is-seo/": {
   "file": "blog/what-is-seo/index.html",
@@ -1615,5 +1615,57 @@
   ],
   "body": "",
   "lastmod": "2026-12-18"
+ },
+ "/blog/arabic-content-writer-hiring/": {
+  "file": "blog/arabic-content-writer-hiring/index.html",
+  "lang": "en",
+  "title": "Arabic Content Writer: What to Expect | Ammar Adel",
+  "desc": "Hiring an Arabic content writer for SEO: what a good one checks before writing, what samples tell you, what you pay for, and the mistakes that cost you the article.",
+  "canonical": "https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/arabic-content-writer-hiring/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"Arabic content writer: what to expect when you hire one\", \"description\": \"Hiring an Arabic content writer for SEO: what a good one checks before writing, what samples tell you, what you pay for, and the mistakes that cost you the article.\", \"inLanguage\": \"en\", \"datePublished\": \"2026-12-19\", \"dateModified\": \"2026-12-19\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/\"}, \"url\": \"https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/\"}"
+  ],
+  "body": "",
+  "lastmod": "2026-12-19"
+ },
+ "/ar/blog/arabic-content-writer-hiring/": {
+  "file": "ar/blog/arabic-content-writer-hiring/index.html",
+  "lang": "ar",
+  "title": "كاتب محتوى عربي: ماذا تتوقع عندما توظّف واحدًا | عمار عادل",
+  "desc": "توظيف كاتب محتوى عربي لـSEO: ما يفحصه الكاتب الجيد قبل أن يكتب، وماذا تقولك النماذج، وعلى أي شيء تدفع، والأخطاء التي تكلفك المقال.",
+  "canonical": "https://ammaradelseo.github.io/ar/blog/arabic-content-writer-hiring/",
+  "alts": [
+   [
+    "en",
+    "https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/"
+   ],
+   [
+    "ar",
+    "https://ammaradelseo.github.io/ar/blog/arabic-content-writer-hiring/"
+   ],
+   [
+    "x-default",
+    "https://ammaradelseo.github.io/blog/arabic-content-writer-hiring/"
+   ]
+  ],
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"كاتب محتوى عربي: ماذا تتوقع عندما توظّف واحدًا\", \"description\": \"توظيف كاتب محتوى عربي لـSEO: ما يفحصه الكاتب الجيد قبل أن يكتب، وماذا تقولك النماذج، وعلى أي شيء تدفع، والأخطاء التي تكلفك المقال.\", \"inLanguage\": \"ar\", \"datePublished\": \"2026-12-19\", \"dateModified\": \"2026-12-19\", \"author\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"publisher\": {\"@type\": \"Person\", \"name\": \"Ammar Adel\", \"url\": \"https://ammaradelseo.github.io/\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://ammaradelseo.github.io/ar/blog/arabic-content-writer-hiring/\"}, \"url\": \"https://ammaradelseo.github.io/ar/blog/arabic-content-writer-hiring/\"}"
+  ],
+  "body": "",
+  "lastmod": "2026-12-19"
  }
 }
