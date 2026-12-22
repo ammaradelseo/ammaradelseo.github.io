@@ -27,3 +27,12 @@ Written by the content/publishing agent. Newest first.
 - Blog indexes trimmed again (EN 658, AR 668) because the new card pushed them past 700; the prose blocks were cut so three more cards fit before the next trim.
 - Trap found: the AR furniture in `new_post.py` was still colloquial ("اعمل معايا", "مقالات تانية", "كلمني على واتساب"). Fixed the defaults to MSA for future posts, and the new AR article uses "اعمل معي", "مقالات أخرى", "راسلني على واتساب".
 - `gen_cards.py` rewrote the superseded v3 cards of the 11 retitled pages; those files were reverted so no live image changed in place.
+
+## 2026-12-22 — article: keyword research for beginners (EN + AR)
+
+- URLs: `/blog/keyword-research-for-beginners/` and `/ar/blog/keyword-research-for-beginners/`. 64 pages, sitemap 64 URLs, every content page inside 650-700 words (EN 652, AR 653), both cards 1200x630 with the title only.
+- Phrase test (Google Autocomplete, no keyword tool available): `keyword research for beginners` returns 8 suggestions (guide, tools, mistakes, how to do keyword research); `البحث عن الكلمات المفتاحية` returns 6 (in Google, tools, sites, how to). Rejected: `how to choose keywords` (academic papers only), `traffic drop after redesign` (empty), `why did my traffic drop` (road traffic), `كيف أختار الكلمات المفتاحية` (empty), `كلمات مفتاحية` (grammar and YouTube).
+- No performance numbers on either page. The only digits are structural: four kinds of intent, one page per search, a thousand words.
+- Internal links out: seo-for-small-business, what-is-seo, services/seo-content-writing. Internal links in: `/blog/what-is-seo/`, `/services/local-seo/`, `/ar/services/local-seo/`, `/ar/services/` now point at the new article.
+- Blog index: AR trimmed to 700 (EN 699) after the new card; the "what is coming next" line dropped the keyword-research promise because it is now published.
+- `indexing-log.csv` extended with the two new URLs (status pending, group 4-blog), so the submission queue matches the sitemap.

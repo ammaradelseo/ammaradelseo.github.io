@@ -92,6 +92,9 @@ PAGES = {
  '/blog/arabic-content-writer-hiring/': ('content',
    "Line drawing: a page outline beside a pen and a short checklist of questions.", None),
  '/ar/blog/arabic-content-writer-hiring/': ('content', None, "رسم خطي: مخطط صفحة بجانب قلم وقائمة أسئلة قصيرة."),
+ '/blog/keyword-research-for-beginners/': ('steps',
+   "Line drawing: three stacked question rows beside a magnifier and a short list.", None),
+ '/ar/blog/keyword-research-for-beginners/': ('steps', None, "رسم خطي: ثلاثة صفوف أسئلة فوق بعضها بجانب عدسة وقائمة قصيرة."),
  '/privacy/': ('review', 'Line drawing: a checklist beside a clock face and a text panel.', 'Line drawing: a checklist beside a clock face and a text panel.'),
  '/ar/privacy/': ('review', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.'),
 
