@@ -95,6 +95,9 @@ PAGES = {
  '/blog/keyword-research-for-beginners/': ('steps',
    "Line drawing: three stacked question rows beside a magnifier and a short list.", None),
  '/ar/blog/keyword-research-for-beginners/': ('steps', None, "رسم خطي: ثلاثة صفوف أسئلة فوق بعضها بجانب عدسة وقائمة قصيرة."),
+ '/blog/site-speed-seo/': ('technical',
+   "Line drawing: a gauge beside three stacked bars and a short list of fixes.", None),
+ '/ar/blog/site-speed-seo/': ('technical', None, "رسم خطي: مؤشر بجانب ثلاثة أعمدة وقائمة إصلاحات قصيرة."),
  '/privacy/': ('review', 'Line drawing: a checklist beside a clock face and a text panel.', 'Line drawing: a checklist beside a clock face and a text panel.'),
  '/ar/privacy/': ('review', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.', 'رسم خطي: قائمة مهام بجانب وجه ساعة ولوحة نص.'),
 

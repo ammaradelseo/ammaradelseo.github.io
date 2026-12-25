@@ -36,3 +36,12 @@ Written by the content/publishing agent. Newest first.
 - Internal links out: seo-for-small-business, what-is-seo, services/seo-content-writing. Internal links in: `/blog/what-is-seo/`, `/services/local-seo/`, `/ar/services/local-seo/`, `/ar/services/` now point at the new article.
 - Blog index: AR trimmed to 700 (EN 699) after the new card; the "what is coming next" line dropped the keyword-research promise because it is now published.
 - `indexing-log.csv` extended with the two new URLs (status pending, group 4-blog), so the submission queue matches the sitemap.
+
+## 2026-12-25 — article: page speed and SEO (EN + AR)
+
+- URLs: `/blog/site-speed-seo/` and `/ar/blog/site-speed-seo/`. 66 pages, sitemap 66 URLs, all inside 650-700 words (EN 693, AR 660), both cards 1200x630 with the title only.
+- Phrase test (Google Autocomplete): `page speed seo` returns 10 suggestions and `site speed seo` 6; Arabic `سرعة الموقع` returns 10 (including تحسين سرعة الموقع, فحص سرعة الموقع جوجل, سرعة تحميل الموقع). Rejected: `service page seo` (3, off-intent), `internal linking for seo` (English strong but Arabic `الربط الداخلي` is PUBG and `الروابط الداخلية` returns one echo, so no dual demand), `ecommerce product page seo` (empty), `تحسين الصور للسيو` and `الوصف الوصفي` (empty).
+- No numbers anywhere on either page, including Google's published speed thresholds: the article tells the reader to aim for the field report and to check the current thresholds in Google's docs instead of quoting them.
+- Internal links out: what-is-technical-seo, keyword-research-for-beginners, services/technical-seo (both languages). Internal links in: `/services/technical-seo/`, `/services/`, `/ar/services/technical-seo/`, `/ar/services/`.
+- Blog index: the prose blocks were restructured this time instead of nibbled. Dropped "Who these are for" (EN) and "لمن تُكتب هذه المقالات" plus "كيف تُستفاد هذه المقالات عمليًا" (AR), and shortened the remaining blocks, so both indexes now sit near 655-686 with room for the next two cards.
+- indexing-log.csv extended with the two new URLs (pending, group 4-blog).
